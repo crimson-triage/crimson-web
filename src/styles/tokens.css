@@ -1,0 +1,26 @@
+:root {
+  /* Brand colours */
+  --white: #ffffff;
+  --crimson: #8c000f;
+  --crimson-dark: #5e000a;
+  --ink-heading: #111111;
+  --ink-body: #141414;
+  --ink-muted: #52525b;
+  --azure: #e6eaf4;
+  --navy: #0a2537;
+  --line: #e4e4e7;
+  --line-strong: #d4d4d8;
+
+  /* Tier colours (amber is a placeholder) */
+  --tier-crimson: #8c000f;
+  --tier-amber: #e0a526;
+  --tier-green: #008d00;
+  --tier-blue: #0637f3;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --page-max: 1280px;
+  --gutter: clamp(20px, 4vw, 56px);
+}
